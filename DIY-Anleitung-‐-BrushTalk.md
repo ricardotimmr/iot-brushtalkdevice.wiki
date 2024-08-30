@@ -61,15 +61,15 @@ Express.js einrichten:
 Erstelle ein neues Verzeichnis für das Projekt und initialisiere ein Node.js-Projekt:
 bash
 Code kopieren
-mkdir AudioServer
-cd AudioServer
-npm init -y
+`mkdir AudioServer`
+`cd AudioServer`
+`npm init -y`
 
 
 ### Installiere Express.js:
 bash
 Code kopieren
-npm install express
+`npm install express`
 
 
 Server-Code erstellen:
@@ -78,13 +78,13 @@ Server starten:
 Starte den Server mit folgendem Befehl:
 bash
 Code kopieren
-node server.js
+`node server.js`
 
 
 Verwende einen Dienst wie Serveo, um den Server öffentlich zugänglich zu machen:
 bash
 Code kopieren
-ssh -R 80:localhost:80 serveo.net
+`ssh -R 80:localhost:80 serveo.net`
 
 
 Notiere dir die URL, die von Serveo/ngrok bereitgestellt wird. Diese URL wird in den ESP32 Sketch eingefügt.
