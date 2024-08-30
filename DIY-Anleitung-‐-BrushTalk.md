@@ -72,11 +72,14 @@ Verkabele die Komponenten wie folgt:
 
 Installiere folgende Bibliotheken über den Bibliotheksverwalter:
 
-- WiFi
-- HTTPClient
-- SD
-- FS
-- I2S (wird automatisch über das ESP32-Board-Paket installiert)
+- #include <Arduino.h>
+- #include <WiFi.h>
+- #include <HTTPClient.h>
+- #include <WiFiClientSecure.h>
+- #include <SD.h>
+- #include <FS.h>
+- #include <driver/i2s.h>
+- #include <driver/adc.h>
 
 ### Sketch hochladen
 
