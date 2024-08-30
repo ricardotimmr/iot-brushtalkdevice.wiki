@@ -34,7 +34,7 @@ MOSI: Pin 23
 MISO: Pin 19
 SCK: Pin 18
 CS: Pin 5
-### 3. Software-Installation
+## 3. Software-Installation
 Arduino IDE einrichten:
 Installiere die Arduino IDE (falls noch nicht installiert).
 Füge das ESP32 Board in der Arduino IDE hinzu:
