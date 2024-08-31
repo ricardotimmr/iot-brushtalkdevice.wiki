@@ -150,6 +150,6 @@ Das System kann als Teil des VREUNDE-Projekts in die "Bibliothek der Nähe" aufg
 
 ## 7. Dokumentation und Weiterentwicklung
 
-Für eine vollständige Dokumentation des Projekts oder zum Herunterladen der aktuellen Version als ZIP-Datei, besuche die folgende URL: [Link zur Dokumentation oder ZIP-Download]
+Für eine vollständige Dokumentation des Projekts oder zum Herunterladen der aktuellen Version als ZIP-Datei, besuche die folgende URL: (https://github.com/ricardotimmr/iot-brushtalkdevice/blob/main/Team4_Dokumentation_Zink_Henrichsmeyer_Timm.pdf)
 
 Stelle sicher, dass du die Dokumentation regelmäßig überprüfst, um Updates und Verbesserungen zu erhalten.
